@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+
+# MPLAB X (generated build artifacts; nbproject/configurations.xml and project.xml ARE tracked)
+firmware/**/build/
+firmware/**/dist/
+firmware/**/.generated_files/
+firmware/**/nbproject/private/
+firmware/**/nbproject/Makefile-*
+firmware/**/nbproject/Makefile*.mk
+firmware/**/*.mc3.bak
+firmware/**/disassembly/
+
+# MPLAB / ipecmd log droppings
+MPLABXLog.xml*
+log.*
+
+# Editors
+.vs/
+*.swp
